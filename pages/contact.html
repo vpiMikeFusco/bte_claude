@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Bert Thomas Electric — get a quote, ask about a repair, or call us at (416) 746-3200 or toll-free 1-877-746-3207.">
+  <title>Contact &amp; Get a Quote — Bert Thomas Electric</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<div id="nav-wrap"></div>
+
+<main id="main-content">
+  <div class="contact-layout">
+
+    <div class="contact-info-side">
+      <div class="sec-eyebrow" style="color:var(--orange2)">Get in touch</div>
+      <h2>Let's talk motors.</h2>
+      <p>Submit a quote request, ask about a repair, or just call us — we pick up the phone.</p>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6 19.79 19.79 0 0 1 1.62 4.93 2 2 0 0 1 3.56 3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <h4>Phone</h4>
+          <p>
+            <a href="tel:4167463200" style="color:rgba(255,255,255,0.55)">(416) 746-3200</a> — Greater Toronto<br>
+            <a href="tel:18777463207" style="color:rgba(255,255,255,0.55)">1-877-746-3207</a> — Toll Free Canada
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h4>Location</h4>
+          <p>Greater Toronto Area, Ontario<br>You can also visit us — please call ahead</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <h4>Response time</h4>
+          <p>Quote requests answered within 1 hour<br>during regular business hours</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <h4>Email</h4>
+          <p>Use the form to the right — we<br>respond to all enquiries promptly</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-side">
+      <h3 id="contact-form-heading">Send a quote request</h3>
+      <form id="contact-form" novalidate aria-labelledby="contact-form-heading">
+        <div class="cf-row-2">
+          <div class="cf-row">
+            <label for="cf-name">Your name <span aria-hidden="true" style="color:var(--orange)">*</span></label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" placeholder="Jane Smith" required aria-required="true">
+          </div>
+          <div class="cf-row">
+            <label for="cf-company">Company</label>
+            <input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="Acme Industrial">
+          </div>
+        </div>
+        <div class="cf-row-2">
+          <div class="cf-row">
+            <label for="cf-email">Email address <span aria-hidden="true" style="color:var(--orange)">*</span></label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" placeholder="jane@company.com" required aria-required="true">
+          </div>
+          <div class="cf-row">
+            <label for="cf-phone">Phone number</label>
+            <input type="tel" id="cf-phone" name="phone" autocomplete="tel" placeholder="(416) 555-0100">
+          </div>
+        </div>
+        <div class="cf-row">
+          <label for="cf-type">Enquiry type</label>
+          <select id="cf-type" name="type">
+            <option value="quote">Product quote</option>
+            <option value="repair">Repair / rewind</option>
+            <option value="warranty">Warranty service</option>
+            <option value="machine-shop">Machine shop</option>
+            <option value="general">General enquiry</option>
+          </select>
+        </div>
+        <div class="cf-row">
+          <label for="cf-part">Part number (if known)</label>
+          <input type="text" id="cf-part" name="part" placeholder="e.g. F48H07A01">
+        </div>
+        <div class="cf-row">
+          <label for="cf-msg">Message <span aria-hidden="true" style="color:var(--orange)">*</span></label>
+          <textarea id="cf-msg" name="message" placeholder="Describe what you need — part numbers, quantities, application details, urgency…" required aria-required="true"></textarea>
+        </div>
+        <button type="submit" class="cf-submit">Send message</button>
+        <div class="form-success" id="cf-success" role="alert">
+          ✓ Message sent! We'll be in touch within the hour during business hours.
+        </div>
+        <div class="form-success" id="cf-error" style="display:none;background:#fce4ec;border-color:#ef9a9a;color:#880e4f" role="alert">
+          Please fill in all required fields before submitting.
+        </div>
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<div id="footer-wrap"></div>
+<script src="../js/nav.js"></script>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const name = document.getElementById('cf-name').value.trim();
+  const email = document.getElementById('cf-email').value.trim();
+  const msg = document.getElementById('cf-msg').value.trim();
+  if (!name || !email || !msg) {
+    document.getElementById('cf-error').style.display = 'block';
+    document.getElementById('cf-success').classList.remove('show');
+    return;
+  }
+  document.getElementById('cf-error').style.display = 'none';
+  document.getElementById('cf-success').classList.add('show');
+  this.querySelector('.cf-submit').disabled = true;
+  this.querySelector('.cf-submit').textContent = 'Sent!';
+});
+</script>
+</body>
+</html>

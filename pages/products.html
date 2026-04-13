@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search 48,000+ electric motors, pumps, drives, fan blades, and power transmission parts. Filter by category, brand, HP, enclosure, and voltage.">
+  <title>Products — Bert Thomas Electric</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .cat-fan { background:#f3e5f5; color:#4a148c; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .clear-btn { display:block; width:100%; margin-top:20px; padding:8px; background:transparent; border:1px solid var(--border); border-radius:6px; font-size:12px; font-weight:600; color:var(--sub); cursor:pointer; font-family:var(--ff); transition:all 0.15s; }
+    .clear-btn:hover { border-color:var(--orange); color:var(--orange); }
+  </style>
+</head>
+<body>
+
+<div id="nav-wrap"></div>
+
+<div class="detail-overlay" id="detail-overlay" aria-hidden="true"></div>
+
+<aside class="detail-panel" id="detail-panel" role="complementary" aria-label="Product detail" aria-hidden="true">
+  <div class="det-head">
+    <div>
+      <h2 id="dp-model">—</h2>
+      <p id="dp-subtitle">—</p>
+    </div>
+    <button class="det-close" id="det-close" aria-label="Close product detail">&#x2715;</button>
+  </div>
+  <div class="det-body">
+    <div class="det-img-area" aria-hidden="true">
+      <svg width="100" height="100" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="32" fill="none" stroke="currentColor" stroke-width="3"/>
+        <rect x="24" y="44" width="52" height="12" rx="5" fill="currentColor" opacity="0.1"/>
+        <rect x="24" y="44" width="52" height="12" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="50" cy="50" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="8"  y1="50" x2="24" y2="50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <line x1="76" y1="50" x2="92" y2="50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <rect x="14" y="43" width="10" height="14" rx="2" fill="currentColor" opacity="0.25"/>
+        <rect x="76" y="43" width="10" height="14" rx="2" fill="currentColor" opacity="0.25"/>
+      </svg>
+    </div>
+    <div class="det-section">Key specifications</div>
+    <div class="det-spec-grid" id="dp-specs"></div>
+    <div class="det-section" style="margin-top:16px">Full details</div>
+    <div id="dp-fields"></div>
+  </div>
+  <div class="det-quote">
+    <h4>Request a quote for this part</h4>
+    <div class="qf-row">
+      <label for="qp-part">Part number</label>
+      <input type="text" id="qp-part" readonly>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <div class="qf-row">
+        <label for="qp-qty">Quantity</label>
+        <input type="number" id="qp-qty" value="1" min="1">
+      </div>
+      <div class="qf-row">
+        <label for="qp-urgency">Urgency</label>
+        <select id="qp-urgency">
+          <option>Standard</option>
+          <option>Urgent — same day</option>
+          <option>Emergency</option>
+        </select>
+      </div>
+    </div>
+    <div class="qf-row">
+      <label for="qp-name">Your name</label>
+      <input type="text" id="qp-name" placeholder="Jane Smith" autocomplete="name">
+    </div>
+    <div class="qf-row">
+      <label for="qp-email">Email address</label>
+      <input type="email" id="qp-email" placeholder="jane@company.com" autocomplete="email">
+    </div>
+    <div class="qf-row">
+      <label for="qp-notes">Notes (optional)</label>
+      <textarea id="qp-notes" placeholder="Application details, alternative part numbers, urgency…"></textarea>
+    </div>
+    <button class="qf-submit" id="qp-submit">Send quote request</button>
+    <div class="form-success" id="qp-success" role="alert">
+      ✓ Quote request sent! We'll respond within the hour during business hours.
+    </div>
+  </div>
+</aside>
+
+<main id="main-content">
+  <div class="page-hero">
+    <div class="sec-eyebrow">48,321 parts</div>
+    <h1>Product catalogue</h1>
+    <p>Electric motors, fan blades, blower wheels, and power transmission equipment from all major manufacturers.</p>
+  </div>
+
+  <div class="products-layout">
+
+    <aside class="products-sidebar" aria-label="Filter products">
+
+      <div class="sidebar-section-title">Category</div>
+      <label class="filter-label"><input type="checkbox" class="filter-cat" value="Motor (A/C)" onchange="applyFilters()"> Motor (A/C) <span class="filter-count">47,421</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-cat" value="Fan Blade" onchange="applyFilters()"> Fan Blade <span class="filter-count">465</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-cat" value="Blower Wheel (Double Inlet)" onchange="applyFilters()"> Blower Wheel (Double) <span class="filter-count">216</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-cat" value="Blower Wheel (Single Inlet)" onchange="applyFilters()"> Blower Wheel (Single) <span class="filter-count">212</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-cat" value="Parts" onchange="applyFilters()"> Parts <span class="filter-count">7</span></label>
+
+      <div class="sidebar-section-title">Brand</div>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="GE"               onchange="applyFilters()"> GE <span class="filter-count">8,437</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="AO Smith"         onchange="applyFilters()"> AO Smith <span class="filter-count">4,687</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Fasco"            onchange="applyFilters()"> Fasco <span class="filter-count">4,235</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Marathon"         onchange="applyFilters()"> Marathon <span class="filter-count">3,190</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Emerson"          onchange="applyFilters()"> Emerson <span class="filter-count">2,153</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Leeson"           onchange="applyFilters()"> Leeson <span class="filter-count">1,817</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Electrohome"      onchange="applyFilters()"> Electrohome <span class="filter-count">1,237</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Franklin"         onchange="applyFilters()"> Franklin <span class="filter-count">1,164</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Universal"        onchange="applyFilters()"> Universal <span class="filter-count">923</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Century"          onchange="applyFilters()"> Century <span class="filter-count">388</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Baldor"           onchange="applyFilters()"> Baldor <span class="filter-count">306</span></label>
+      <label class="filter-label"><input type="checkbox" class="filter-brand" value="Teco-Westinghouse" onchange="applyFilters()"> Teco-Westinghouse <span class="filter-count">297</span></label>
+
+      <button class="clear-btn" id="clear-filters" aria-label="Clear all filters">Clear all filters</button>
+
+    </aside>
+
+    <div class="products-main">
+      <div class="search-toolbar">
+        <div class="search-field-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="search" class="search-field" id="prod-search"
+                 placeholder="Search part number, brand, model…"
+                 oninput="applyFilters()" aria-label="Search products">
+        </div>
+        <select class="search-select" id="prod-cat" onchange="applyFilters()" aria-label="Filter by category">
+          <option value="">All categories</option>
+          <option value="Motor (A/C)">Motor (A/C)</option>
+          <option value="Fan Blade">Fan Blade</option>
+          <option value="Blower Wheel (Double Inlet)">Blower Wheel (Double Inlet)</option>
+          <option value="Blower Wheel (Single Inlet)">Blower Wheel (Single Inlet)</option>
+          <option value="Parts">Parts</option>
+        </select>
+        <select class="search-select" id="prod-sort" onchange="applyFilters()" aria-label="Sort results">
+          <option value="default">Relevance</option>
+          <option value="az">Model A–Z</option>
+          <option value="za">Model Z–A</option>
+          <option value="cat">Category</option>
+          <option value="brand">Brand</option>
+        </select>
+        <button class="search-btn" onclick="applyFilters()">Search</button>
+      </div>
+
+      <div class="results-bar">
+        <span id="result-count" aria-live="polite" aria-atomic="true">Loading catalogue…</span>
+        <span style="font-size:12px;color:var(--sub)">Click any row to view details &amp; request a quote</span>
+      </div>
+
+      <div class="active-filters" id="active-filters" aria-label="Active filters" aria-live="polite"></div>
+
+      <div class="products-table-wrap" id="table-wrap">
+        <div class="loading-state" id="loading-state">
+          <div class="spinner" aria-hidden="true"></div>
+          Loading 48,321 products…
+        </div>
+        <table class="products-table" id="products-table" role="grid"
+               aria-label="Product catalogue" style="display:none">
+          <thead>
+            <tr>
+              <th scope="col" style="width:130px">Category</th>
+              <th scope="col" style="width:160px">Model number</th>
+              <th scope="col">Brand / description</th>
+              <th scope="col" style="width:90px">Action</th>
+            </tr>
+          </thead>
+          <tbody id="prod-tbody" role="rowgroup"></tbody>
+        </table>
+      </div>
+
+      <div class="pagination-bar" id="pagination-bar" style="display:none">
+        <span id="page-info" style="font-size:13px;color:var(--sub)"></span>
+        <nav class="pagination" id="pagination" aria-label="Results pages"></nav>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div id="footer-wrap"></div>
+<script src="../js/nav.js"></script>
+<script src="../js/products.js"></script>
+</body>
+</html>
